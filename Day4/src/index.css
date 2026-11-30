@@ -1,0 +1,48 @@
+
+:root {
+  font-family: "Times New Roman", serif;
+  color: black;
+  background: white;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 8px;
+  min-width: 320px;
+  background-color: white;
+  color: black;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 40px;
+  margin: 32px 24px;
+}
+
+h2 {
+  font-size: 24px;
+  margin: 0 24px 24px;
+}
+
+input {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+button {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+}
